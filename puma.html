@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+* {
+        margin: 0px;
+        padding: 0px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        background-color: black;
+    }
+
+    ul {
+        display: flex;
+        gap: 30px;
+        color: white;
+        list-style: none;
+        margin-top: 35px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    nav img {
+        height: 100px;
+        width: 110px;
+    }
+
+    .search_bar {
+        margin: 35px 30px;
+    }
+    .search_bar input {
+        height: 32px;
+        width: 200px;
+        border-radius: 5px;
+        border-style: none;
+    }
+
+    .search_bar button {
+        height: 33px;
+        width: 70px;
+        border-radius: 5px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        background-color: black;
+        color: white;
+        border-color: white;
+    }
+    .Banner {
+        background-image: url(https://assets.myntassets.com/assets/images/2020/4/14/992fb81f-7487-4c81-9e0b-907a09bc8fcb1586846114803-Puma-SIS-MainBanner-Banner.jpg);
+        height: 400px;
+        background-size: cover;
+        margin-top: 5px;
+    }
+    .men{
+        border: 1px solid black;
+        margin-top: 10px;
+        height: 25px;
+        padding: 5px;
+        
+    }
+    .main{
+        display: grid;
+        grid-template-columns: auto auto auto;
+        margin-left: 100px;
+        margin-top: 30px;
+        
+    }
+    .aboutt{
+        display: flex;
+        gap: 60px;
+    }
+    .posters{
+        display: flex;
+        gap: 50px;
+        margin-left: 50px;
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .patanahi{
+        height: 20px;
+        width: 340px;
+        background-color: black;
+        color: white;
+        text-align: center;
+        border-radius: 5px;
+        margin-top: 10px;
+        cursor: pointer;
+        padding: 5px;
+    }
+    /* ----- FOOTER ----- */
+.footer {
+  background-color: #0b0b0b;
+  color: #e6e6e6;
+  font-family: "Poppins", sans-serif;
+  padding: 60px 8%;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr 1.2fr;
+  gap: 40px;
+  border-bottom: 1px solid #222;
+  padding-bottom: 40px;
+}
+
+.footer-logo h2 {
+  font-size: 24px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.footer-logo span {
+  color: #e60023; /* Accent color */
+}
+
+.footer-logo p {
+  margin-top: 10px;
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.link-group h4 {
+  font-size: 15px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.link-group ul {
+  list-style: none;
+  padding: 0;
+}
+
+.link-group ul li {
+  margin-bottom: 8px;
+}
+
+.link-group a {
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.link-group a:hover {
+  color: #fff;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 18px;
+  margin-right: 15px;
+  transition: opacity 0.3s;
+}
+
+.social-icons a:hover {
+  opacity: 0.7;
+}
+
+.newsletter h4 {
+  font-size: 15px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.newsletter form {
+  display: flex;
+  background: #1a1a1a;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  outline: none;
+  background: none;
+  color: #fff;
+}
+
+.newsletter button {
+  background: #e60023;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newsletter button:hover {
+  background: #ff0033;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  color: #777;
+}
+
+.footer-bottom ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  gap: 15px;
+}
+
+.footer-bottom a {
+  color: #999;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-bottom a:hover {
+  color: #fff;
+}
+
+/* ----- RESPONSIVE ----- */
+@media (max-width: 900px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  .newsletter form {
+    flex-direction: column;
+  }
+
+  .newsletter button {
+    width: 100%;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+</style>
+<body>
+    <nav>
+        <div>
+            <img src="https://assets.turbologo.com/blog/en/2019/11/19084917/puma-logo-cover.png">
+        </div>
+        <ul>
+            <li><h3><a>New</a></h3></li>
+            <li><h3><a>Men</a></h3></li>
+            <li><h3><a>women</a></h3></li>
+            <li><h3><a>sports</a></h3></li>
+            <li><h3><a>Kid</a></h3></li>
+            <li><h3><a>sale</a></h3></li>
+        </ul>
+        <div class="search_bar">
+        <input type="text" placeholder="search">
+        <button>search</button>
+        </div>
+    </nav>
+    <div class="Banner"></div>
+    <div class="men"><h3>Men</h3></div>
+    <div class="main">
+        <div>
+            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_450,h_450/global/311767/01/sv01/fnd/IND/fmt/png/Galaxis-Pro-Men's-Performance-Boost-Running-Shoes" height="350px" width="350px">
+            <div class="aboutt"><h3 class="caption">Blktop Rider Suede Sneakers</h3><h3>12999₹</h3></div>
+            <div class="patanahi"><h4>Add to cart</h4></div>
+        </div>
+         <div class="cart">
+            <img
+                src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_350,h_350/global/311724/08/sv01/fnd/IND/fmt/png/Softride-Carson-Hands-free-Sliptech-Walking-Shoes">
+            <div class="aboutt"><h3 class="caption">Blktop Rider Suede Sneakers</h3><h3>13999₹</h3></div>
+            <div class="patanahi"><h4>Add to cart</h4></div>
+        </div>
+         <div class="cart">
+            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_450,h_450/global/402200/05/sv01/fnd/IND/fmt/png/X-Ray-2-Square-Retro-Style-Sneakers"
+                height="350px" width="350px">
+            <div class="aboutt"><h3 class="caption">Blktop Rider Suede Sneakers</h3><h3>19999₹</h3></div>
+            <div class="patanahi"><h4>Add to cart</h4></div>
+        </div>
+        <div class="cart">
+            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_350,h_350/global/311767/04/sv01/fnd/IND/fmt/png/Galaxis-Pro-Men's-Performance-Boost-Running-Shoes">
+            <div class="aboutt"><h3 class="caption">Blktop Rider Suede Sneakers</h3><h3>15999₹</h3></div>
+            <div class="patanahi"><h4>Add to cart</h4></div>
+        </div>
+         <div class="cart">
+            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_350,h_350/global/402200/15/sv01/fnd/IND/fmt/png/X-Ray-2-Square-Retro-Style-Sneakers">
+            <div class="aboutt"><h3 class="caption">Blktop Rider Suede Sneakers</h3><h3>13889₹</h3></div>
+            <div class="patanahi"><h4>Add to cart</h4></div>
+        </div>
+         <div class="cart">
+            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_350,h_350/global/394371/01/sv01/fnd/IND/fmt/png/Smashic-Comfort-Casual-Sneakers">
+            <div class="aboutt"><h3 class="caption">Blktop Rider Suede Sneakers</h3><h3>12889₹</h3></div>
+            <div class="patanahi"><h4>Add to cart</h4></div>
+        </div>
+         </div>
+        <div class="posters">
+            <div><img src="https://mir-s3-cdn-cf.behance.net/projects/404/4caa1b237233323.Y3JvcCwxMDgwLDg0NCwwLDExNw.png" height="300px" width="300px"></div>
+           <div><img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/puma-sale-shoes-design-template-32845c082d81665128e50d699f02fdad_screen.jpg?ts=1700728228" height="300px" width="300px"></div>
+           <div><img src="https://i.pinimg.com/736x/e0/3b/fd/e03bfd40f39a5525c4594567ae9966ad.jpg" height="300px" width="300px"></div>
+           <div><img src="https://img.freepik.com/free-psd/sneakers-shoes-social-media-template_505751-3346.jpg?semt=ais_hybrid&w=740&q=80" height="300px" width="300px"></div>
+        </div>
+        <footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo">
+      <h2>Practice<span>Store</span></h2>
+      <p>Your go-to place for sport & lifestyle gear.</p>
+    </div>
+
+    <div class="footer-links">
+      <div class="link-group">
+        <h4>Customer Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Order Tracking</a></li>
+          <li><a href="#">Returns & Refunds</a></li>
+          <li><a href="#">Shipping Info</a></li>
+        </ul>
+      </div>
+
+      <div class="link-group">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Investor Relations</a></li>
+        </ul>
+      </div>
+
+      <div class="link-group">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="newsletter">
+      <h4>Join Our Newsletter</h4>
+      <form>
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 PracticeStore. All rights reserved.</p>
+    <ul>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms & Conditions</a></li>
+      <li><a href="#">Cookie Settings</a></li>
+    </ul>
+  </div>
+</footer>
+
+   
+</body>
+</html>
